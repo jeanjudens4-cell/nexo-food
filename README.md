@@ -3,7 +3,7 @@
 
 ### Descubra o prazer de cozinhar.
 
-O NEXO FOOD é um site de receitas desenvolvido em grupo como projeto acadêmico. A plataforma permite explorar receitas, pesquisar pratos, consultar ingredientes e modos de preparo e salvar receitas favoritas.
+O Nexo FOOD é um site de receitas desenvolvido em grupo como projeto acadêmico. A plataforma permite explorar receitas, pesquisar pratos, consultar ingredientes e modos de preparo e salvar receitas favoritas.
 
 ## ✨ Funcionalidades
 
